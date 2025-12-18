@@ -1,1 +1,1 @@
-Welcome to the yesterland wiki!
+Welcome to the Yesterland wiki!
